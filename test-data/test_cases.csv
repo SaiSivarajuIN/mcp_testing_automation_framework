@@ -1,0 +1,6 @@
+id,layer,scenario,expected
+UI-01,UI,Open practice page,Page title is present
+API-01,API,GET practice page,HTTP 200
+DB-01,DB,SELECT 1,Value equals 1
+XL-01,Excel,Read test case workbook,Expected headers exist
+FS-01,Filesystem,Read test case CSV,Five cases exist

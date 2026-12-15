@@ -1,0 +1,6 @@
+.env
+.env.*
+claude_desktop_config.json
+reports/*
+!reports/.gitkeep
+*.xlsx
