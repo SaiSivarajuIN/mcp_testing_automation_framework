@@ -51,6 +51,10 @@ Act as a Senior QA Automation Engineer.
 Do not modify database records or mark unexecuted tests as passed.
 ```
 
+### Sample Report
+
+![Test Execution Report](reports\screenshots\report_Screenshot.png)
+
 ## Alternative to Claude Desktop: Jan.ai
 
 [Jan.ai](https://jan.ai/) can be used as an alternative MCP client.
