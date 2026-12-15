@@ -53,7 +53,7 @@ Do not modify database records or mark unexecuted tests as passed.
 
 ### Sample Report
 
-![Test Execution Report](reports\screenshots\report_Screenshot.png)
+![Test Execution Report](reports/screenshots/report_Screenshot.png)
 
 ## Alternative to Claude Desktop: Jan.ai
 
